@@ -1,0 +1,200 @@
+:root {
+  --color-primary: #2563EB;
+  --color-primary-hover: #1D4ED8;
+  --color-success: #10B981;
+  --color-danger: #EF4444;
+  --color-warning: #F59E0B;
+
+  --color-bg: #F8FAFC;
+  --color-card: #FFFFFF;
+  --color-border: #E5E7EB;
+
+  --color-text: #111827;
+  --color-text-muted: #6B7280;
+
+  --radius-lg: 20px;
+  --radius-md: 12px;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.container-full {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card-login {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.849);
+  max-width: 400px;
+  width: 100%;
+  padding: 2rem;
+}
+
+.card-main {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.849);
+  width: 100%;
+  max-width: 600px;
+  padding: 2rem;
+}
+
+.card-main2 {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.849);
+  width: 100%;
+  max-width: 850px;
+  padding: 2rem;
+}
+
+.card-layout {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.849);
+  width: 100%;
+  padding: 2rem;
+}
+
+.card-carrousel {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.849);
+  max-width: 400px;
+  width: 100%;
+}
+
+/* ===== BOTONES ===== */
+.btn-primary-custom {
+  background-color: var(--color-primary);
+  border: none;
+  color: #fff;
+  border-radius: 999px;
+}
+
+.btn-primary-custom:hover {
+  background-color: var(--color-primary-hover);
+}
+
+/* ===== INPUTS ===== */
+.form-control-custom {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  text-align: center;
+}
+
+.form-control-custom:focus {
+  border-color: var(--color-primary);
+  box-shadow: none;
+}
+
+/* ===== LINKS ===== */
+.link {
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* ===== LOGIN BACKGROUND ===== */
+.bg-auth {
+  background: linear-gradient(135deg, #2563EB, #3B82F6);
+  min-height: 100vh;
+}
+
+/* ===== UTILIDADES ===== */
+.text-muted-custom {
+  color: var(--color-text-muted);
+}
+
+.mensajeError {
+  margin: 1rem auto;
+  background-color: rgba(255, 74, 74, 0.473);
+  border: 1px solid #ff4a4a;
+  color: #ffffff;
+  padding: 0.75rem;
+  border-radius:  var(--radius-lg);
+  text-align: center;
+  font-size: 0.9rem;
+  max-width: 50%;
+}
+
+.mensajeSuccess {
+  margin: 1rem auto;
+  background-color: rgba(18, 96, 214, 0.74);
+  border: 1px solid #a1d1ff;
+  color: #ffffff;
+  padding: 0.75rem;
+  border-radius:  var(--radius-lg);
+  text-align: center;
+  font-size: 0.9rem;
+  max-width: 50%;
+}
+
+.btn-cerrar {
+  background: transparent;
+  border: none;
+  color: #6d1c1c;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-cerrar:hover {
+  opacity: 0.6;
+}
+
+/* Animación salida */
+.fade-out {
+  opacity: 0;
+  transform: translateY(-5px);
+  transition: all 0.4s ease;
+}
+
+.home-btn {
+    font-size: 2.2rem;
+    color: #015be2;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    border-radius: 12px;
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+
+.home-btn:hover {
+    background-color: rgba(13, 110, 253, 0.1);
+    transform: scale(1.1);
+}
+
+.create-btn {
+    font-size: 2.2rem;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    border-radius: 12px;
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+
+.create-btn:hover {
+    background-color: rgba(0, 247, 41, 0.521);
+    transform: scale(1.1);
+}
