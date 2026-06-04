@@ -1,4 +1,4 @@
-# BibliotecaSys Academic Project
+# EbaisSys Academic Project
 
 Web application developed to manage a basic EBAIS system. It allows handling patient information and basic administrative 
 processes using CRUD operations. The system follows MVC architecture and includes validations for data management.
